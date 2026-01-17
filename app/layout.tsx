@@ -7,6 +7,9 @@ const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" }); // Con
 export const metadata: Metadata = {
     title: "Mana Drink | Future of Freshness",
     description: "Premium cold-pressed juices.",
+    icons: {
+        icon: "/images/logo.png",
+    },
 };
 
 export default function RootLayout({
