@@ -5,7 +5,7 @@ import "./globals.css";
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" }); // Configure Outfit
 
 export const metadata: Metadata = {
-    title: "Mana Drink | Future of Freshness",
+    title: "JS Drinks | Future of Freshness",
     description: "Premium cold-pressed juices.",
     icons: {
         icon: "/images/logo.png",
